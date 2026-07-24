@@ -4,8 +4,8 @@ namespace nudny::sdl {
 	Main::Main(std::string, unsigned int t_width, unsigned int t_height)
    		: m_title{t_title}	{
 		SDL_Init(SDL_INIT_VIDEO);
-		m_window = SDL_CrateWindow(
-				m_title.c_str();
+		m_window = SDL_CreateWindow(
+				m_title.c_str(),
 				t_width,
 				t_height,
 				SDL_WINDOW_OPENGL
@@ -23,7 +23,7 @@ namespace nudny::sdl {
 
 	bool Main::isRunning() { return !done; };
 	void Main::handleEvents() {
-		while(SDL_PollEvent(m_event)) {
+		while(SDL_PollEvent(&m_event)) {
 			if(m_event.type == SDL_EVENT_QUIT) {
 				done = true;
 			}

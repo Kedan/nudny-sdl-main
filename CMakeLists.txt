@@ -50,12 +50,14 @@ add_executable(${APP_NAME}
 target_include_directories(${MOD_NAME}
 	PUBLIC
 	include
+	submodule/nudny-main/include
 	SDL3::SDL3
 )
 
 target_include_directories(${APP_NAME}
 	PUBLIC
 	include
+	submodule/nudny-main/include
 	SDL3::SDL3
 )
 

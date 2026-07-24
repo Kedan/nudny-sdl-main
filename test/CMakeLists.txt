@@ -7,6 +7,7 @@ add_executable(${MOD_NAME}_UNIT_TESTS
 target_include_directories(${MOD_NAME}_UNIT_TESTS
 	PUBLIC
 		${CMAKE_CURRENT_SOURCE_DIR}/include
+		../submodule/nudny-main/include
 		../include	
 )
 

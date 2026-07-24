@@ -1,0 +1,3 @@
+[submodule "submodule/nudny-main"]
+	path = submodule/nudny-main
+	url = https://github.com/Kedan/nudny-main.git

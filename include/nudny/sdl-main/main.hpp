@@ -20,7 +20,7 @@ namespace nudny::sdl {
 
 			SDL_Window* m_window{nullptr};
 			SDL_Event m_event;
-			bool done{false}
+			bool done{false};
 	}; //class Main
 	
 }; // namespace nudny::sdl
