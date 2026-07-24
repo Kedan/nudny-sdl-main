@@ -36,6 +36,8 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(googletest)
 enable_testing()
 
+find_package(SDL3 REQUIRED)
+
 add_library(${MOD_NAME}
 	src/${MOD_DIR}/main.cpp
 )
@@ -48,11 +50,13 @@ add_executable(${APP_NAME}
 target_include_directories(${MOD_NAME}
 	PUBLIC
 	include
+	SDL3::SDL3
 )
 
 target_include_directories(${APP_NAME}
 	PUBLIC
 	include
+	SDL3::SDL3
 )
 
 if(ENABLE_CLANG_TIDY)
