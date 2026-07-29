@@ -15,6 +15,8 @@ cc_library(
 	],
 	deps = [ 
 		"@nlohmann_json//:json",
+		 "@sdl//:SDL3",
+		"@nudny-main//:nudny-main"
 	],
 )
 
@@ -34,14 +36,20 @@ cc_test(
 		":nudny-sdl-main",
 		"@googletest//:gtest_main",
 		"@nlohmann_json//:json",
+		"@nudny-main//:nudny-main",
+		 "@sdl//:SDL3"
 	],
 )
 
 cc_binary(
 	name = "app",
-	srcs = [ "src/main.cpp"	],
+	srcs = [ 
+		"src/main.cpp",
+	],
 	deps = [ 
 		":nudny-sdl-main",
-		"@nlohmann_json//:json"
+		"@nlohmann_json//:json",
+		"@nudny-main//:nudny-main",
+		 "@sdl//:SDL3"
 	],
 )

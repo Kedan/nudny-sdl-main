@@ -9,3 +9,10 @@ git_override(
 bazel_dep(name = "platforms", version = "0.0.11")
 bazel_dep(name = "rules_python", version = "2.2.0-rc0")
 bazel_dep(name = "nlohmann_json", version = "3.12.0")
+bazel_dep(name = "sdl", version = "3.2.18")
+bazel_dep(name = "nudny-main")
+git_override(
+	module_name="nudny-main",
+	remote="https://github.com/Kedan/nudny-main.git",
+	commit="4125e6dffecb50d6c2b0880a757fe5949a147027",
+)

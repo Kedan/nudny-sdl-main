@@ -5,8 +5,8 @@ namespace nudny::sdl {
 		SDL_Init(SDL_INIT_VIDEO);
 		m_window = SDL_CreateWindow(
 				m_title.c_str(),
-				t_width,
-				t_height,
+				static_cast<int>(t_width),
+				static_cast<int>(t_height),
 				SDL_WINDOW_OPENGL
 				);
 		if(m_window == NULL) {
