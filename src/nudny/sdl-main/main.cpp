@@ -1,8 +1,7 @@
 #include <nudny/sdl-main/main.hpp>
 
 namespace nudny::sdl {
-	Main::Main(std::string, unsigned int t_width, unsigned int t_height)
-   		: m_title{t_title}	{
+	Main::Main(std::string, unsigned int t_width, unsigned int t_height) {
 		SDL_Init(SDL_INIT_VIDEO);
 		m_window = SDL_CreateWindow(
 				m_title.c_str(),
@@ -30,6 +29,6 @@ namespace nudny::sdl {
 		}
 	}
 	void Main::clear() {}
-	void Main::displau() {}
+	void Main::display() {}
 	void Main::update() {}
 }; //namespace nudny::sdl

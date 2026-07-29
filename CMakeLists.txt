@@ -54,10 +54,20 @@ target_include_directories(${MOD_NAME}
 	SDL3::SDL3
 )
 
+target_link_libraries(${MOD_NAME}
+	PUBLIC
+	SDL3::SDL3
+)
+
 target_include_directories(${APP_NAME}
 	PUBLIC
 	include
 	submodule/nudny-main/include
+	SDL3::SDL3
+)
+
+target_link_libraries(${APP_NAME}
+	PUBLIC
 	SDL3::SDL3
 )
 

@@ -15,7 +15,7 @@ namespace nudny::sdl {
 		protected:
 			void handleEvents();
 			void clear();
-			void displau();
+			void display();
 			void update();
 
 			SDL_Window* m_window{nullptr};
